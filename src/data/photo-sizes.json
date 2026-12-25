@@ -1,0 +1,298 @@
+{
+  "apartment-block": [
+    1200,
+    2104
+  ],
+  "bantry-promenade": [
+    1400,
+    957
+  ],
+  "bath-view": [
+    1200,
+    1490
+  ],
+  "bedroom-arch": [
+    1344,
+    880
+  ],
+  "bedroom-bath": [
+    1200,
+    1490
+  ],
+  "bedroom-doors": [
+    1400,
+    935
+  ],
+  "bedroom-garden": [
+    1400,
+    935
+  ],
+  "bedroom-green": [
+    1344,
+    880
+  ],
+  "bedroom-grey": [
+    1152,
+    1024
+  ],
+  "bedroom-sea": [
+    1400,
+    793
+  ],
+  "bedroom-white-arch": [
+    1344,
+    880
+  ],
+  "camps-bay": [
+    960,
+    1280
+  ],
+  "camps-modern": [
+    1536,
+    1024
+  ],
+  "cantilever": [
+    1800,
+    752
+  ],
+  "concrete-pavilion": [
+    1536,
+    861
+  ],
+  "concrete-terrace": [
+    1536,
+    863
+  ],
+  "constantia-vines": [
+    1400,
+    1054
+  ],
+  "dev-row": [
+    1200,
+    1593
+  ],
+  "dev-terraces": [
+    1400,
+    1054
+  ],
+  "dev-yard": [
+    1400,
+    933
+  ],
+  "entrance-stone": [
+    1200,
+    1593
+  ],
+  "fresnaye-dusk": [
+    1200,
+    1800
+  ],
+  "fresnaye-villa": [
+    1200,
+    1800
+  ],
+  "hero-night": [
+    1536,
+    864
+  ],
+  "hout-cliffs": [
+    1400,
+    1054
+  ],
+  "hout-yachts": [
+    1400,
+    933
+  ],
+  "journal-bay": [
+    1400,
+    1054
+  ],
+  "journal-beach": [
+    1400,
+    785
+  ],
+  "journal-sold": [
+    1400,
+    1054
+  ],
+  "journal-steps": [
+    1200,
+    1593
+  ],
+  "journal-villa": [
+    1400,
+    1400
+  ],
+  "journal-wind": [
+    1100,
+    1925
+  ],
+  "kitchen-beams": [
+    1400,
+    785
+  ],
+  "kitchen-concrete": [
+    1400,
+    1400
+  ],
+  "kitchen-cream": [
+    1200,
+    1490
+  ],
+  "kitchen-dark": [
+    1400,
+    785
+  ],
+  "kitchen-green": [
+    1280,
+    928
+  ],
+  "kitchen-light": [
+    1400,
+    785
+  ],
+  "kitchen-timber": [
+    1200,
+    960
+  ],
+  "listing-bantry": [
+    1280,
+    960
+  ],
+  "listing-clifton": [
+    1280,
+    960
+  ],
+  "listing-constantia": [
+    1280,
+    960
+  ],
+  "listing-hout": [
+    1280,
+    960
+  ],
+  "lounge-double": [
+    1200,
+    1800
+  ],
+  "lounge-oak": [
+    1200,
+    1593
+  ],
+  "lounge-plaster": [
+    1400,
+    1054
+  ],
+  "pool-dusk": [
+    1400,
+    933
+  ],
+  "pool-loungers": [
+    1400,
+    800
+  ],
+  "rent-balcony": [
+    1200,
+    1490
+  ],
+  "rent-beach": [
+    1000,
+    1328
+  ],
+  "rent-garden": [
+    1000,
+    1328
+  ],
+  "rent-kitchen": [
+    1000,
+    1328
+  ],
+  "rent-lounge": [
+    1024,
+    1024
+  ],
+  "rent-townhouse": [
+    1200,
+    904
+  ],
+  "sipho": [
+    960,
+    1280
+  ],
+  "team-anke": [
+    900,
+    1200
+  ],
+  "team-carla": [
+    900,
+    1200
+  ],
+  "team-duncan": [
+    900,
+    900
+  ],
+  "team-helen": [
+    900,
+    1200
+  ],
+  "team-lindiwe": [
+    900,
+    1200
+  ],
+  "team-mei": [
+    900,
+    1200
+  ],
+  "team-nomsa": [
+    900,
+    1200
+  ],
+  "team-pieter": [
+    900,
+    1200
+  ],
+  "team-priya": [
+    900,
+    1200
+  ],
+  "team-rohan": [
+    900,
+    1200
+  ],
+  "team-themba": [
+    900,
+    1200
+  ],
+  "team-yusuf": [
+    900,
+    1200
+  ],
+  "team-zanele": [
+    900,
+    1200
+  ],
+  "terrace-golden": [
+    1536,
+    864
+  ],
+  "terrace-white": [
+    1400,
+    1050
+  ],
+  "thandiwe": [
+    960,
+    1280
+  ],
+  "veranda-home": [
+    1200,
+    1490
+  ],
+  "villa-pool": [
+    1536,
+    878
+  ],
+  "vineyard-mist": [
+    1400,
+    1054
+  ]
+}
