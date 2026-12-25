@@ -37,6 +37,9 @@ const areaMeta: Record<string, [string, string]> = {
   "bantry-bay-fresnaye": ["Bantry Bay and Fresnaye guide: calm sea views", "Out of the wind and close to the city. A guide to living in Bantry Bay and Fresnaye, with prices, schools, parking and the best streets to look at."],
   constantia: ["Constantia area guide: vineyards and big plots", "Old oaks, wine farms and plots measured in thousands of square metres. Read about prices, schools, winter rain and traffic in Constantia."],
   "hout-bay": ["Hout Bay area guide: harbour life and value", "A harbour town inside the city, with family homes for less than on the rest of the coast. Prices, wind, schools and the three roads out of Hout Bay."],
+  "sea-point": ["Sea Point area guide: promenade and flats", "Life beside the promenade in Sea Point: what front-row apartments cost, where to park, which streets are quiet and how winter treats a sea-facing balcony."],
+  llandudno: ["Llandudno area guide: beach, dark and quiet", "No shops, no streetlights and a beach at the bottom of every road. Our Llandudno guide covers prices, wind, the school and parking in the summer season."],
+  bishopscourt: ["Bishopscourt area guide: gardens and schools", "Large gardens next door to Kirstenbosch. Read our Bishopscourt guide to plot sizes, school runs, winter rain and the quietest roads in the suburb."],
 };
 
 const listingMeta: Record<string, string> = {
@@ -52,6 +55,12 @@ const listingMeta: Record<string, string> = {
   "cantilever-house-hout-bay": "3-bedroom cedar house for sale in Hout Bay",
   "garden-apartment-camps-bay": "Garden apartment for sale in Camps Bay",
   "veranda-house-constantia": "Single-storey house for sale in Constantia",
+  "curved-balcony-apartment-sea-point": "Sea-view apartment for sale in Sea Point",
+  "white-gable-house-sea-point": "Restored 1930s house for sale in Sea Point",
+  "boulder-house-llandudno": "Timber beach house for sale in Llandudno",
+  "dark-cube-house-llandudno": "3-bedroom cube house for sale in Llandudno",
+  "hovering-roof-house-bishopscourt": "5-bedroom house for sale in Bishopscourt",
+  "low-house-under-oaks-bishopscourt": "1960s garden house for sale, Bishopscourt",
 };
 
 const clip = (text: string) => (text.length <= 158 ? text : `${text.slice(0, text.lastIndexOf(" ", 154)).replace(/[,.;]$/, "")}...`);
@@ -59,7 +68,7 @@ const clip = (text: string) => (text.length <= 158 ? text : `${text.slice(0, tex
 /** One entry per real URL, detail pages included. The build pre-renders each one and lists it in the sitemap. */
 const topics: PageMeta[] = [
   { path: "/", title: "Cape Town estate agency, Clifton to Constantia", description: "Kloof Estates sells and lets homes from Clifton to Constantia. A concept website with sample homes, area guides, honest valuations and local advice." },
-  { path: "/buy", title: "Homes for sale in Cape Town", description: "Search sample homes for sale in Clifton, Camps Bay, Bantry Bay, Fresnaye, Constantia and Hout Bay by area, type, price range and bedrooms." },
+  { path: "/buy", title: "Homes for sale in Cape Town", description: "Search sample homes for sale from Sea Point and Clifton to Llandudno, Hout Bay, Bishopscourt and Constantia by area, type, price range and bedrooms." },
   ...listings.map((l) => ({
     path: `/buy/${l.slug}`,
     title: listingMeta[l.slug],
@@ -69,7 +78,7 @@ const topics: PageMeta[] = [
   { path: "/new-developments", title: "New developments in Cape Town", description: "Three small developments in Fresnaye, Hout Bay and Sea Point, with prices, build stage and the awkward question to ask about each one." },
   { path: "/sell", title: "Sell your home in Cape Town", description: "Sell your Cape Town home for a flat 4.5% commission: valuation in 48 hours, film and styling at our cost, and a private launch to registered buyers." },
   { path: "/valuation", title: "Free home valuation in Cape Town", description: "Tell us about your home in three short steps and pick a time for a visit. See how a written price opinion works, with no cost and no obligation." },
-  { path: "/areas", title: "Cape Town area guides, side by side", description: "Compare Camps Bay, Clifton, Bantry Bay and Fresnaye, Constantia and Hout Bay on price, selling time, wind and distance to the city centre." },
+  { path: "/areas", title: "Cape Town area guides, side by side", description: "Compare eight Cape Town areas, from Sea Point and Clifton to Hout Bay, Constantia and Bishopscourt, on price, selling time, wind and distance to the city." },
   ...areas.map((a) => ({
     path: `/areas/${a.slug}`,
     title: areaMeta[a.slug][0],

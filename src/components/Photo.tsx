@@ -1,4 +1,4 @@
-import { photo, type PhotoName } from "../data/photos";
+import { focus, photo, type PhotoName } from "../data/photos";
 
 type Props = { name: PhotoName; alt: string; sizes: string; className?: string; priority?: boolean };
 
@@ -16,6 +16,7 @@ export function Photo({ name, alt, sizes, className = "", priority = false }: Pr
       loading={priority ? "eager" : "lazy"}
       decoding={priority ? "auto" : "async"}
       fetchPriority={priority ? "high" : undefined}
+      style={focus[name] ? { objectPosition: focus[name] } : undefined}
       className={`absolute inset-0 size-full object-cover ${className}`}
     />
   );

@@ -1,6 +1,6 @@
 import type { PhotoName } from "./photos";
 
-export type AreaSlug = "camps-bay" | "clifton" | "bantry-bay-fresnaye" | "constantia" | "hout-bay";
+export type AreaSlug = "camps-bay" | "clifton" | "bantry-bay-fresnaye" | "constantia" | "hout-bay" | "sea-point" | "llandudno" | "bishopscourt";
 
 export type Area = {
   slug: AreaSlug;
@@ -9,6 +9,8 @@ export type Area = {
   short: string;
   median: string;
   days: string;
+  /** One or two words for the comparison table */
+  wind: string;
   caption: string;
   photo: PhotoName;
   alt: string;
@@ -31,6 +33,7 @@ export const areas: Area[] = [
     short: "Camps Bay",
     median: "R 24.8m",
     days: "44 days",
+    wind: "Gusty in summer",
     caption: "Camps Bay · 12 minutes to the city · Blue Flag beach",
     photo: "camps-bay",
     alt: "Camps Bay beach curving below the Twelve Apostles in late sun",
@@ -60,6 +63,7 @@ export const areas: Area[] = [
     short: "Clifton",
     median: "R 46.0m",
     days: "61 days",
+    wind: "Sheltered",
     caption: "Clifton · 10 minutes to the city · Four sheltered beaches",
     photo: "listing-clifton",
     alt: "Terraced glass house above granite boulders and a small white beach",
@@ -89,6 +93,7 @@ export const areas: Area[] = [
     short: "Bantry Bay",
     median: "R 21.5m",
     days: "39 days",
+    wind: "Very sheltered",
     caption: "Bantry Bay · 9 minutes to the city · Calm in the south-easter",
     photo: "bantry-promenade",
     alt: "White homes beside a stone walkway along a calm blue sea",
@@ -118,6 +123,7 @@ export const areas: Area[] = [
     short: "Constantia",
     median: "R 18.2m",
     days: "52 days",
+    wind: "Moderate, wet winters",
     caption: "Constantia · 20 minutes to the city · Wine farms and old oaks",
     photo: "constantia-vines",
     alt: "Green vineyard rows below a mountain with low cloud",
@@ -147,6 +153,7 @@ export const areas: Area[] = [
     short: "Hout Bay",
     median: "R 9.6m",
     days: "47 days",
+    wind: "Windy on the beach",
     caption: "Hout Bay · 25 minutes to the city · Working harbour",
     photo: "hout-cliffs",
     alt: "Steep golden slopes falling to a grey-blue sea",
@@ -168,6 +175,96 @@ export const areas: Area[] = [
       { name: "The valley floor", text: "Leafy, sheltered and close to the schools." },
       { name: "The western slopes", text: "Bay views and timber homes among the fynbos." },
       { name: "Beach side", text: "Walk to the sand. Accept the wind." },
+    ],
+  },
+  {
+    slug: "sea-point",
+    name: "Sea Point",
+    short: "Sea Point",
+    median: "R 10.2m",
+    days: "42 days",
+    wind: "Breezy, salty in winter",
+    caption: "Sea Point · 8 minutes to the city · Promenade and seawater pool",
+    photo: "sea-point-palms",
+    alt: "White terraces and tall palms beside a pale beach on a clear morning",
+    second: { photo: "sea-point-veranda", alt: "Rattan chair on a white balcony with the sea behind the wall" },
+    city: "8 minutes",
+    agent: "sipho",
+    headline: "Living in Sea Point: the whole city walks past your door",
+    intro: "Sea Point is the part of the Atlantic Seaboard where you can sell the second car. Apartment blocks stand between the mountain and the promenade, and by six in the morning the runners, the prams and the swimmers have already taken their shifts. It is busy, and that is the point.",
+    notes: [
+      { title: "Prices", text: "Most homes here are apartments, so you are buying a building as well as a view. The front row on Beach Road costs far more per square metre than the same floor plan two streets back. A parking bay on the title is worth real money." },
+      { title: "School runs", text: "The suburb has its own primary and high school, and many children walk. City Bowl schools are a short drive along High Level Road if you leave before the buses do." },
+      { title: "Wind", text: "Signal Hill and Lion's Head take the edge off the south-easter, although gusts still find the gaps between the towers. Winter is the real test. North-westers push spray over the sea wall, so look at balcony rails and window frames on the front row." },
+      { title: "Traffic", text: "Three roads run side by side to the city: Beach Road, Main Road and High Level Road. MyCiTi buses use the lower ones. Finding a space in the street after seven in the evening is a sport." },
+      { title: "Coffee and errands", text: "Main Road and Regent Road have bakeries, grocers, a hardware shop and more coffee than anyone needs. The Pavilion on Beach Road has a big seawater pool with the ocean on the other side of the wall." },
+    ],
+    suits: ["People who would rather walk than drive", "First apartments and downsizers", "Owners who want steady long-term tenants"],
+    thinkTwice: ["You need silence before seven in the morning", "You have two cars and one parking bay"],
+    streets: [
+      { name: "Beach Road", text: "Front-row views, sea air and the sound of the promenade." },
+      { name: "Between the main roads", text: "Older blocks and small houses, with everything within five minutes on foot." },
+      { name: "Above High Level Road", text: "Steeper and quieter, with sunsets over the rooftops." },
+    ],
+  },
+  {
+    slug: "llandudno",
+    name: "Llandudno",
+    short: "Llandudno",
+    median: "R 23.5m",
+    days: "66 days",
+    wind: "Changes by the corner",
+    caption: "Llandudno · 20 minutes to the city · No shops, one beach",
+    photo: "llandudno-beach",
+    alt: "Mountain slope falling to a wide beach with foam on the sand at sunset",
+    second: { photo: "lounge-pines", alt: "Timber living room with tall windows onto trees and the sea" },
+    city: "20 minutes",
+    agent: "anke",
+    headline: "Living in Llandudno: a beach, a school and nothing to buy",
+    intro: "Llandudno sits in its own bowl of granite between Camps Bay and Hout Bay. There are no shops, no restaurants and no streetlights, and the residents intend to keep it that way. What you get instead is a beach at the bottom of every road and a sky with stars in it.",
+    notes: [
+      { title: "Prices", text: "Few homes come up in a year, so one sale can move the average. Buyers pay for the walk to the sand, for privacy from the road above and for a plot that does not need blasting. A garage at street level saves more than money." },
+      { title: "School runs", text: "The primary school is inside the suburb, a walk from most front doors. High school means a drive, either over the hill to Camps Bay or down into Hout Bay." },
+      { title: "Wind", text: "The bowl plays tricks. One terrace is still while the neighbour's umbrella leaves for Brazil. No map of it exists, and nobody agrees on the calmest corner. Come back on a windy afternoon with a sheet of paper." },
+      { title: "Traffic", text: "You turn off Victoria Road and wind down to the sea. On hot weekends visitors park along every verge, and the last hundred metres home can take ten minutes. In winter you will have the road to yourself." },
+      { title: "Coffee and errands", text: "There is nowhere to buy milk. Hout Bay is the nearest supermarket, about ten minutes away, so people here keep lists and borrow eggs." },
+    ],
+    suits: ["Surfers and families with sandy cars", "Buyers who value the dark and the quiet", "People who plan their shopping"],
+    thinkTwice: ["You like to walk to dinner", "Steep steps and long driveways worry you"],
+    streets: [
+      { name: "The beach end", text: "Shortest walk to the sand, and the most visitors in January." },
+      { name: "The middle bends", text: "Homes tucked between boulders, each with its own small weather." },
+      { name: "Below Victoria Road", text: "The widest views and the longest climb back from a swim." },
+    ],
+  },
+  {
+    slug: "bishopscourt",
+    name: "Bishopscourt",
+    short: "Bishopscourt",
+    median: "R 26.0m",
+    days: "71 days",
+    wind: "Filtered by trees",
+    caption: "Bishopscourt · 15 minutes to the city · Next door to Kirstenbosch",
+    photo: "bishopscourt-avenue",
+    alt: "Quiet road under a tunnel of tall green trees",
+    second: { photo: "bishopscourt-garden", alt: "Stone path through a deep green garden in soft light" },
+    city: "15 minutes",
+    agent: "carla",
+    headline: "Living in Bishopscourt: large gardens below the mountain",
+    intro: "Bishopscourt takes its name from the archbishop's residence that is still here. It is a small suburb of large gardens on the eastern side of the mountain, with Kirstenbosch as its neighbour. The houses hide behind hedges, and the birds are louder than the traffic.",
+    notes: [
+      { title: "Prices", text: "Many plots are around 4 000 m², and that land is what you pay for. A dated house on a good, level plot can cost as much as a new one on a slope. Ask about title deed conditions before you plan a second dwelling." },
+      { title: "School runs", text: "This is the reason many families move here. Several of the city's oldest schools are in Rondebosch, Newlands and Claremont, ten to fifteen minutes away. The lift clubs are well organised and slightly competitive." },
+      { title: "Wind", text: "Big trees break up the south-easter before it reaches your lunch table. Rain is the other half of the bargain. The slopes below the mountain are among the wettest parts of the city in winter, so ask to see the drains as well as the roses." },
+      { title: "Traffic", text: "The M3 runs along the edge of the suburb and carries you to the city, except between 07:00 and 08:30, when it carries you slowly. Rhodes Drive is the pretty way round to Constantia Nek." },
+      { title: "Coffee and errands", text: "There are no shops inside the suburb. Claremont and Newlands are five minutes down the hill, and Kirstenbosch has a tea room that residents treat as their own kitchen." },
+    ],
+    suits: ["Families with children at school in the southern suburbs", "Gardeners who think in trees", "Buyers who want privacy without leaving town"],
+    thinkTwice: ["You want to see the sea from your bed", "A large garden sounds like a second job"],
+    streets: [
+      { name: "The Kirstenbosch side", text: "Highest and greenest, with the mountain filling the windows." },
+      { name: "The middle roads", text: "Level plots, old hedges and very little passing traffic." },
+      { name: "The Claremont side", text: "Closest to shops and schools, with some hum from the M3." },
     ],
   },
 ];

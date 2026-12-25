@@ -33,7 +33,7 @@ export type Listing = {
   agent: string;
 };
 
-/** The first four are the featured homes on the home page, in design order. */
+/** The first eight are the featured homes on the home page. The first four are the design's own, in its order. */
 export const listings: Listing[] = [
   {
     slug: "terraced-glass-house-clifton",
@@ -394,9 +394,184 @@ export const listings: Listing[] = [
     costs: { rates: 7_300, utilities: 4_200, care: 6_900 },
     agent: "carla",
   },
+  {
+    slug: "curved-balcony-apartment-sea-point",
+    ref: "KL 2045",
+    area: "sea-point",
+    place: "SEA POINT · BEACH ROAD",
+    title: "Third-floor apartment with curved balconies",
+    badge: "SEA VIEW",
+    type: "apartment",
+    beds: 2,
+    baths: 2,
+    size: 116,
+    parking: "1 basement bay",
+    built: "2017",
+    price: 12_600_000,
+    photos: [
+      { name: "sea-point-balconies", alt: "White apartment building with curved balconies above palms in warm light" },
+      { name: "sea-point-veranda", alt: "Rattan chair on a white balcony with a curtain moving in front of the sea" },
+      { name: "kitchen-linen", alt: "Plain linen-coloured kitchen with one open shelf" },
+    ],
+    summary: "Two bedrooms on the sunny corner of a small block, with the promenade across the road.",
+    story: [
+      "The balcony wraps around the corner, so there is a seat in the sun at breakfast and another one at six in the evening. The sliding doors fold away completely, and the living room becomes part of the outside.",
+      "The kitchen is small, well planned and quiet to look at. The second bedroom sits on the side street, which makes it the better one for light sleepers.",
+    ],
+    features: ["Wrap-around balcony of 22 m²", "Lift from the basement", "Backup power for lifts and lights", "Bicycle store with a tap", "Fibre in every room", "One minute to the promenade"],
+    knowFirst: "There is one bay, and no visitor parking. Guests should come by bus or come early.",
+    costs: { rates: 7_100, levy: 6_400, utilities: 1_900, care: 800 },
+    agent: "sipho",
+  },
+  {
+    slug: "white-gable-house-sea-point",
+    ref: "KL 2039",
+    area: "sea-point",
+    place: "SEA POINT · ABOVE HIGH LEVEL ROAD",
+    title: "White house with a tall chimney",
+    type: "house",
+    beds: 3,
+    baths: 2.5,
+    size: 224,
+    plot: "410 m²",
+    parking: "1 garage, 1 open bay",
+    built: "1936, restored 2021",
+    price: 16_800_000,
+    photos: [
+      { name: "sea-point-villa", alt: "White two-storey house with a clay tile roof and lit rooms at dusk" },
+      { name: "dining-timber", alt: "Old timber table and chairs in low sun on a plaster wall" },
+      { name: "bedroom-linen", alt: "White bedroom with arched windows and a linen bed" },
+    ],
+    summary: "A restored 1930s house in a suburb of apartments, with a front lawn and its original floors.",
+    story: [
+      "Houses are rare in Sea Point, and most of the old ones have been cut into flats. This one was put back together in 2021, with the staircase, the arched windows and the pine floors all where they started.",
+      "Two covered terraces face west and share the evening. Upstairs, the largest bedroom looks over the rooftops to a strip of sea that gets wider the longer you live here.",
+    ],
+    features: ["Original pine floors and arched windows", "Two covered west terraces", "New roof timbers in 2021", "Study off the landing", "Walled back courtyard", "Six-minute walk to Main Road"],
+    knowFirst: "The house is older than 60 years, so changes to the outside need a heritage permit.",
+    costs: { rates: 9_200, utilities: 3_600, care: 4_300 },
+    agent: "rohan",
+  },
+  {
+    slug: "boulder-house-llandudno",
+    ref: "KL 2042",
+    area: "llandudno",
+    place: "LLANDUDNO · THE BEACH END",
+    title: "Gabled timber house at the water's edge",
+    type: "house",
+    beds: 4,
+    baths: 3,
+    size: 330,
+    plot: "980 m²",
+    parking: "2 covered bays",
+    built: "2012",
+    price: 34_500_000,
+    photos: [
+      { name: "llandudno-boulders", alt: "Dark timber house above a beach of round granite boulders at dusk" },
+      { name: "lounge-pines", alt: "Open living room with tall windows, linen sofas and a long table" },
+      { name: "bath-stone", alt: "White bath against a wall of grey stone tiles" },
+    ],
+    summary: "A low gabled house at the edge of the sand, with granite for a garden wall.",
+    story: [
+      "The architect kept every boulder on the plot and drew the house around them. From the beach you see a dark roof and some grass. From inside you see mostly water.",
+      "One long room holds the kitchen, a table for ten and two sofas that face each other instead of a television. The bedrooms are at the back, where the rocks keep them dark and quiet.",
+    ],
+    features: ["Two-minute walk to the sand", "Outdoor shower and wetsuit rail", "Slow-combustion stove", "Rainwater tanks, 10 000 litres", "Boat-grade fittings outside", "Solar with a 15 kWh battery"],
+    knowFirst: "On hot Sundays the beach car park fills up and the road outside follows. Plan to be home by ten.",
+    costs: { rates: 20_300, utilities: 4_700, care: 8_900 },
+    agent: "anke",
+  },
+  {
+    slug: "dark-cube-house-llandudno",
+    ref: "KL 2046",
+    area: "llandudno",
+    place: "LLANDUDNO · THE MIDDLE BENDS",
+    title: "Dark cube house above the tide line",
+    badge: "NEW",
+    type: "house",
+    beds: 3,
+    baths: 3,
+    size: 268,
+    plot: "760 m²",
+    parking: "Carport for 2 cars",
+    built: "2020",
+    price: 26_900_000,
+    photos: [
+      { name: "llandudno-cube", alt: "Dark timber cube house with glowing windows above rocks at the water" },
+      { name: "lounge-stair", alt: "White living room with an open timber stair and a glass wall to the sea" },
+      { name: "kitchen-loft", alt: "Concrete and walnut kitchen beside a deep sofa" },
+    ],
+    summary: "Two stacked boxes of charred timber, dark outside and full of light within.",
+    story: [
+      "The upper box is turned slightly so that each bedroom has a different piece of the view. The lower one is a single room with glass on two sides, and most of life happens there.",
+      "The boards were charred before they were fixed, an old Japanese way of protecting wood. It needs oil every few years and no paint at all.",
+    ],
+    features: ["Charred timber cladding", "Double-height living room", "Underfloor heating on both levels", "Bedrooms each with a shower room", "Sheltered courtyard on the mountain side", "Board store at the gate"],
+    knowFirst: "There are 38 steps from the carport to the front door, and no lift.",
+    costs: { rates: 15_700, utilities: 3_900, care: 5_200 },
+    agent: "anke",
+  },
+  {
+    slug: "hovering-roof-house-bishopscourt",
+    ref: "KL 2035",
+    area: "bishopscourt",
+    place: "BISHOPSCOURT · THE MIDDLE ROADS",
+    title: "Glass and concrete house on a green acre",
+    type: "house",
+    beds: 5,
+    baths: 5,
+    size: 690,
+    plot: "4 100 m²",
+    parking: "4 garages",
+    built: "2018",
+    price: 46_000_000,
+    photos: [
+      { name: "bishopscourt-lawn", alt: "Modern concrete house with a floating roof above a sloping lawn" },
+      { name: "kitchen-walnut", alt: "Walnut kitchen and dining room behind a wall of glass cabinets" },
+      { name: "fireside-books", alt: "Plaster fireplace beside dark bookshelves and a cream armchair" },
+    ],
+    summary: "A long roof, a wall of glass and an acre of grass that rolls down to a line of old trees.",
+    story: [
+      "The upper floor hovers over the garden and gives the terrace below its shade. In the late afternoon the whole front of the house turns the colour of the mountain.",
+      "Inside it is warmer than you expect. The kitchen is walnut, the fireplace is raw plaster, and there is a wall for about two thousand books. The owners are leaving the shelves and taking the books.",
+    ],
+    features: ["Guest wing with a kitchenette", "Borehole and irrigation", "Three fireplaces", "Staff cottage", "Solar with 30 kWh of storage", "Approved plans for a tennis court"],
+    knowFirst: "The lawn drains towards the lower hedge and stays soft in July. The pipes were renewed in 2024.",
+    costs: { rates: 27_400, utilities: 8_600, care: 17_800 },
+    agent: "carla",
+  },
+  {
+    slug: "low-house-under-oaks-bishopscourt",
+    ref: "KL 2027",
+    area: "bishopscourt",
+    place: "BISHOPSCOURT · KIRSTENBOSCH SIDE",
+    title: "Low house under the old oaks",
+    type: "house",
+    beds: 4,
+    baths: 3,
+    size: 356,
+    plot: "3 850 m²",
+    parking: "2 garages, room for 6 cars",
+    built: "1967, renewed 2019",
+    price: 23_750_000,
+    photos: [
+      { name: "bishopscourt-oaks", alt: "Low timber and stone house with a stepping-stone path under oak trees" },
+      { name: "dining-books", alt: "Round stone table in front of shelves full of books and pottery" },
+      { name: "bedroom-walnut", alt: "Calm bedroom with a timber headboard and brown linen" },
+    ],
+    summary: "A single-storey 1967 house that was repaired with respect and never made to look new.",
+    story: [
+      "The rooms run in one line, and each of them has its own door to the garden. The oaks were here first, and the roof has a notch in it to prove the point.",
+      "The dining room doubles as a library and is where people end up at midnight. A gate at the back leads to a lane, and the lane leads towards Kirstenbosch.",
+    ],
+    features: ["Single storey with a garden door in every room", "Original stone and hardwood, repaired in 2019", "Insulated roof", "Library dining room", "Well point for the garden", "Pottery studio with a kiln connection"],
+    knowFirst: "Oaks drop acorns in autumn, leaves in winter and shade all summer. The lounge needs a lamp by four in June.",
+    costs: { rates: 13_600, utilities: 4_900, care: 11_700 },
+    agent: "carla",
+  },
 ];
 
-export const featured = listings.slice(0, 4);
+export const featured = listings.slice(0, 8);
 export const listingBySlug = (slug?: string) => listings.find((l) => l.slug === slug);
 export const listingsIn = (area: AreaSlug) => listings.filter((l) => l.area === area);
 
@@ -406,7 +581,7 @@ export type Filters = { area: string; type: string; price: string; beds: string;
 
 export const noFilters: Filters = { area: "", type: "", price: "", beds: "", sort: "" };
 
-const seaboard: AreaSlug[] = ["clifton", "camps-bay", "bantry-bay-fresnaye"];
+const seaboard: AreaSlug[] = ["clifton", "camps-bay", "bantry-bay-fresnaye", "sea-point", "llandudno"];
 
 const priceBands: Record<string, [number, number]> = { "under-15": [0, 15e6], "15-40": [15e6, 40e6], "over-40": [40e6, Infinity] };
 
@@ -418,6 +593,9 @@ export const filterOptions = {
     { value: "bantry-bay-fresnaye", label: "Bantry Bay and Fresnaye" },
     { value: "constantia", label: "Constantia" },
     { value: "hout-bay", label: "Hout Bay" },
+    { value: "sea-point", label: "Sea Point" },
+    { value: "llandudno", label: "Llandudno" },
+    { value: "bishopscourt", label: "Bishopscourt" },
   ],
   type: Object.entries(homeTypes).map(([value, label]) => ({ value, label })),
   price: [

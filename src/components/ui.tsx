@@ -38,13 +38,16 @@ export function Button({ children, tone = "primary", icon: Glyph = ArrowUpRightI
   );
 }
 
-export const SquareButton = ({ label, icon: Glyph, onClick, disabled }: { label: string; icon: ComponentType<IconProps>; onClick: () => void; disabled?: boolean }) => (
+type SquareButtonProps = { label: string; icon: ComponentType<IconProps>; onClick: () => void; disabled?: boolean; tone?: "outline" | "ink"; size?: string };
+
+/** Uses aria-disabled, so that a keyboard user who reaches the end of a list does not lose the focus. */
+export const SquareButton = ({ label, icon: Glyph, onClick, disabled = false, tone = "outline", size = "size-13" }: SquareButtonProps) => (
   <button
     type="button"
     aria-label={label}
-    onClick={onClick}
-    disabled={disabled}
-    className="grid size-13 shrink-0 place-items-center rounded-kloof border border-sand/32 text-sand transition-colors duration-300 hover:border-sand hover:bg-sand hover:text-night disabled:pointer-events-none disabled:opacity-40"
+    aria-disabled={disabled}
+    onClick={disabled ? undefined : onClick}
+    className={`grid shrink-0 place-items-center rounded-kloof transition-[color,background-color,border-color,opacity] duration-300 aria-disabled:pointer-events-none aria-disabled:opacity-40 ${size} ${tones[tone]}`}
   >
     <Glyph size={20} />
   </button>

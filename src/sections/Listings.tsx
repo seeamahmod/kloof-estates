@@ -3,21 +3,18 @@ import { ArrowLeftIcon, ArrowRightIcon } from "../components/icons";
 import { ListingCard } from "../components/ListingCard";
 import { Button, Heading, SquareButton } from "../components/ui";
 import { featured } from "../data/listings";
-import { prefersReducedMotion } from "../lib/motion";
+import { useRail } from "../lib/useRail";
 
 export function Listings() {
   const rail = useRef<HTMLUListElement>(null);
-  const move = (direction: number) => {
-    const step = rail.current!.firstElementChild!.clientWidth + 24;
-    rail.current!.scrollBy({ left: direction * step, behavior: prefersReducedMotion() ? "auto" : "smooth" });
-  };
+  const { start, end, move } = useRail(rail);
   return (
     <section data-section="04" className="flex flex-col gap-10 bg-night section-y lg:gap-14">
       <div className="wrap flex flex-col justify-between gap-8 lg:flex-row lg:items-end lg:gap-10">
         <Heading eyebrow="02 · FEATURED HOMES" title="Featured homes for sale in Cape Town this month" className="lg:max-w-[680px]" />
         <div className="flex gap-3">
-          <SquareButton label="Previous homes" icon={ArrowLeftIcon} onClick={() => move(-1)} />
-          <SquareButton label="Next homes" icon={ArrowRightIcon} onClick={() => move(1)} />
+          <SquareButton label="Previous homes" icon={ArrowLeftIcon} onClick={() => move(-1)} disabled={start} />
+          <SquareButton label="Next homes" icon={ArrowRightIcon} onClick={() => move(1)} disabled={end} />
           <Button to="/buy" tone="outline" className="max-sm:grow">
             View all 86 listings
           </Button>

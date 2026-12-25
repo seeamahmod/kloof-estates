@@ -127,7 +127,7 @@ export function AreaPage() {
         <Link to={`/areas/${next.slug}`} className="t-h3 link-line">
           Next: {next.name}
         </Link>
-        <TextLink to="/areas">Compare all five</TextLink>
+        <TextLink to="/areas">Compare all eight</TextLink>
       </nav>
     </article>
   );

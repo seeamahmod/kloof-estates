@@ -7,6 +7,10 @@
     1400,
     957
   ],
+  "bath-stone": [
+    1400,
+    1400
+  ],
   "bath-view": [
     1200,
     1490
@@ -35,13 +39,37 @@
     1152,
     1024
   ],
+  "bedroom-linen": [
+    1200,
+    1490
+  ],
   "bedroom-sea": [
     1400,
     793
   ],
+  "bedroom-walnut": [
+    1200,
+    1500
+  ],
   "bedroom-white-arch": [
     1344,
     880
+  ],
+  "bishopscourt-avenue": [
+    1200,
+    1800
+  ],
+  "bishopscourt-garden": [
+    1400,
+    1400
+  ],
+  "bishopscourt-lawn": [
+    1600,
+    1067
+  ],
+  "bishopscourt-oaks": [
+    1400,
+    2100
   ],
   "camps-bay": [
     960,
@@ -54,6 +82,46 @@
   "cantilever": [
     1800,
     752
+  ],
+  "client-aisha-dawood": [
+    1000,
+    1263
+  ],
+  "client-busi-karl": [
+    1000,
+    1250
+  ],
+  "client-colin": [
+    1000,
+    1333
+  ],
+  "client-gareth-lwazi": [
+    1000,
+    1328
+  ],
+  "client-ingrid": [
+    1200,
+    1200
+  ],
+  "client-jean-luc": [
+    1000,
+    1333
+  ],
+  "client-marco": [
+    1000,
+    1250
+  ],
+  "client-naledi": [
+    1000,
+    1784
+  ],
+  "client-refilwe": [
+    1200,
+    1200
+  ],
+  "client-winston": [
+    1000,
+    1250
   ],
   "concrete-pavilion": [
     1536,
@@ -79,9 +147,21 @@
     1400,
     933
   ],
+  "dining-books": [
+    1400,
+    1400
+  ],
+  "dining-timber": [
+    1500,
+    1000
+  ],
   "entrance-stone": [
     1200,
     1593
+  ],
+  "fireside-books": [
+    1200,
+    1800
   ],
   "fresnaye-dusk": [
     1200,
@@ -151,9 +231,21 @@
     1400,
     785
   ],
+  "kitchen-linen": [
+    1400,
+    980
+  ],
+  "kitchen-loft": [
+    1400,
+    1400
+  ],
   "kitchen-timber": [
     1200,
     960
+  ],
+  "kitchen-walnut": [
+    1500,
+    1200
   ],
   "listing-bantry": [
     1280,
@@ -171,6 +263,18 @@
     1280,
     960
   ],
+  "llandudno-beach": [
+    1400,
+    1400
+  ],
+  "llandudno-boulders": [
+    1400,
+    1693
+  ],
+  "llandudno-cube": [
+    1500,
+    1166
+  ],
   "lounge-double": [
     1200,
     1800
@@ -179,9 +283,17 @@
     1200,
     1593
   ],
+  "lounge-pines": [
+    1500,
+    1000
+  ],
   "lounge-plaster": [
     1400,
     1054
+  ],
+  "lounge-stair": [
+    1500,
+    1130
   ],
   "pool-dusk": [
     1400,
@@ -214,6 +326,22 @@
   "rent-townhouse": [
     1200,
     904
+  ],
+  "sea-point-balconies": [
+    1400,
+    2455
+  ],
+  "sea-point-palms": [
+    1400,
+    1400
+  ],
+  "sea-point-veranda": [
+    1400,
+    1400
+  ],
+  "sea-point-villa": [
+    1600,
+    906
   ],
   "sipho": [
     960,

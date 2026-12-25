@@ -29,8 +29,8 @@ export function Stories() {
         </div>
         <figure className="grid gap-8 border-t border-dune pt-10 lg:grid-cols-[480px_1fr] lg:gap-24 lg:pt-14">
           <div className="relative aspect-[4/5] overflow-hidden rounded-kloof">
-            <div data-drift="0.8" className="absolute inset-0">
-              <Photo name={first.photo!.name} alt={first.photo!.alt} sizes="(min-width: 1024px) 520px, 100vw" />
+            <div data-settle className="absolute inset-0 origin-top">
+              <Photo name={first.photo.name} alt={first.photo.alt} sizes="(min-width: 1024px) 520px, 100vw" className="object-top" />
             </div>
           </div>
           <div className="flex flex-col justify-center gap-8">
@@ -50,11 +50,9 @@ export function Stories() {
         <div className="gap-6 md:columns-2 lg:columns-3">
           {rest.map((s, i) => (
             <figure key={s.name} className="mb-6 flex break-inside-avoid flex-col gap-6 rounded-kloof border border-dune p-6 sm:p-7">
-              {s.photo && (
-                <div className="relative aspect-[3/2] overflow-hidden rounded-kloof">
-                  <Photo name={s.photo.name} alt={s.photo.alt} sizes="(min-width: 768px) 420px, 100vw" />
-                </div>
-              )}
+              <div className={`relative overflow-hidden rounded-kloof ${s.photo.portrait ? "aspect-[4/5]" : "aspect-[3/2]"}`}>
+                <Photo name={s.photo.name} alt={s.photo.alt} sizes="(min-width: 768px) 420px, 100vw" className={s.photo.portrait ? "object-top" : ""} />
+              </div>
               <p className="font-mono text-xs leading-none text-earth">[ {String(i + 2).padStart(2, "0")} / 12 ]</p>
               <blockquote className="text-lg leading-[1.5]">“{s.quote}”</blockquote>
               <figcaption className="flex flex-col gap-2">
