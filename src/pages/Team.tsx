@@ -1,3 +1,4 @@
+import { Note } from "../components/Note";
 import { Photo } from "../components/Photo";
 import { Eyebrow } from "../components/ui";
 import { ValuationStrip } from "../components/ValuationStrip";
@@ -10,7 +11,10 @@ export const Team = () => (
         <Eyebrow>THE TEAM</Eyebrow>
         <h1 className="t-h1">Fourteen area specialists who live on their own patch</h1>
       </div>
-      <p className="text-mist">Nobody here covers the whole city. Each person knows a few streets very well, and hands you over to a colleague when you cross into theirs.</p>
+      <div className="flex flex-col gap-5">
+        <p className="text-mist">Nobody here covers the whole city. Each person knows a few streets very well, and hands you over to a colleague when you cross into theirs.</p>
+        <Note>The team is invented for a concept website. The portraits do not show real agents.</Note>
+      </div>
     </section>
     {patches.map((patch) => (
       <section key={patch.id} aria-labelledby={patch.id} className="wrap">
