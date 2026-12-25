@@ -25,7 +25,7 @@ export const Cta = () => (
         </div>
         <Link to="/team#sipho" className="relative block h-[420px] w-full shrink-0 overflow-hidden rounded-kloof lg:h-[440px] lg:w-[360px]">
           <span data-settle className="absolute inset-0">
-            <Photo name="sipho" alt="Sipho Dlamini on a coastal path" sizes="(min-width: 1024px) 400px, 92vw" className="object-[50%_20%] lg:object-center" />
+            <Photo name="sipho" alt="Sipho Dlamini on a coastal path" sizes="(min-width: 1024px) 400px, 92vw" className="object-top lg:object-center" />
           </span>
           <span className="absolute inset-x-4 bottom-4 flex flex-col gap-1.5 rounded-kloof bg-night/72 px-4 py-3.5 text-sand backdrop-blur-[10px]">
             <span className="leading-[1.2] font-semibold">Sipho Dlamini</span>

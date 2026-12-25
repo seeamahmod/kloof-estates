@@ -10,7 +10,7 @@ export const Testimonial = () => {
       <div className="wrap section-y grid items-center gap-10 lg:grid-cols-[480px_1fr] lg:gap-24">
         <div className="relative h-[460px] overflow-hidden rounded-kloof sm:h-[600px]">
           <div data-drift="0.8" className="absolute inset-0">
-            <Photo name={story.photo!.name} alt={story.photo!.alt} sizes="(min-width: 1024px) 520px, 96vw" className="object-[50%_30%] lg:object-center" />
+            <Photo name={story.photo!.name} alt={story.photo!.alt} sizes="(min-width: 1024px) 520px, 96vw" className="object-top lg:object-center" />
           </div>
         </div>
         <figure className="flex flex-col gap-9">
